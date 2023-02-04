@@ -11,3 +11,5 @@
 |function|description|
 |-----|--------|
 |`play`|Plays the media.|
+|`pause`|Pauses the media.|
+|`stop`|Stops the media, wow mr obvious!!!|
