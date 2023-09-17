@@ -3,6 +3,7 @@
 |property|description|
 |-----|--------|
 |`file_name`|The path of the file that contains the media.|
+|`volume`|The media player's volume|
 |`height`|The media player's height in pixels.|
 |`width`|The media player's width in pixels.|
 |`x`|The x-coordinate of the media player in pixels relative to the [window](https://github.com/williamwilling/luagui/wiki/Reference:-Window).           |
@@ -12,4 +13,5 @@
 |-----|--------|
 |`play`|Plays the media.|
 |`pause`|Pauses the media.|
-|`stop`|Stops the media, wow mr obvious!!!|
+|`stop`|Stops the media|
+|`destroy`|Destroys the media|
