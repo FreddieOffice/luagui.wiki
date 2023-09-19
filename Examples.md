@@ -2,7 +2,8 @@
 
 you can play video files using this thing
 and image files too
-and audio files too probably
+and audio files too
+useful for games(background music) but no one will ever make a game using this expect me Sooo.
 
 ## Creating a media player
 
