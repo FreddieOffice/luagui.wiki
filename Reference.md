@@ -15,3 +15,10 @@
 |`pause`|Pauses the media.|
 |`stop`|Stops the media|
 |`destroy`|Destroys the media|
+
+# Window (only new things that i added)
+
+|property|description|
+|-----|--------|
+|`icon`|The icon of the window, the file needs to be in .ico format for this to work.|
+|`status_text`|Creates one status bar and you can change its text.|
